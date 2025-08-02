@@ -1,0 +1,20 @@
+// Font Family
+$main-font: "Gordita";
+$sub-font: "EB Garamond", serif;
+$bootstrapFont: "bootstrap-icons";
+$font-awesome: "Font Awesome 6 Pro";
+
+// Color Settings
+$text-color: rgba(0, 0, 0, 0.7);
+$text-dark: #000;
+$color-one: #ff6725;
+$color-two: #ff3f25;
+$color-three: #fff8f4;
+$color-four: #f5ede8;
+$color-five: #faf1ec;
+$color-six: #00b579;
+
+$border-radius: 0.5rem; // changes the base .rounded size
+$border-radius-sm: 0.25rem; // for .rounded-1 and side-specific classes
+$border-radius-lg: 1rem; // for .rounded-4, etc.
+$border-radius-pill: 2rem; // for .rounded-pill
